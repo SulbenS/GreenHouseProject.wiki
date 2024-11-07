@@ -365,7 +365,6 @@ can be given to members of the same group if any of the following conditions are
 
 # 9 DEADLINE
 
-Submission on Inspera:
-
+Submission on Inspera: \
 Submission open: 26 November 2024 \
 Submission close: 02 December 2024
