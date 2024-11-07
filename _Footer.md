@@ -1,16 +1,16 @@
-###1 VERSION HISTORY
+# 1 VERSION HISTORY
 
 v2.0 Revised version, 26-09-2024
 Carefully read this document. Please talk to the teacher about any unclear or ambiguity you find
 so that this document can be revised beforehand.
 
-###2 INTRODUCTION
+# 2 INTRODUCTION
 
 The project is part of the course IDATA2304 Computer Communication and Network Programming
 examination. It is a group-activity. This project intends to learn network programming in practice.
 Students are creating a custom solution for a realistic situation.
 
-###3 THE SCENARIO
+# 3 THE SCENARIO
 
 You work at a company called "SMG" (Student-Made Gadgets) which manufactures smart systems
 for farmers. From the user’s perspective, the systems consist of sensor/actuator nodes and controlpanel node(s), see Figure 1.
@@ -33,12 +33,12 @@ There are also control-panel nodes, owned either by the farmers or other users w
 the farms. The control nodes have an overview of sensor data and capabilities to control the actuator
 nodes.
 
-##3.1 HARDWARE SIMULATION
+## 3.1 HARDWARE SIMULATION
 
 You don’t need to worry about the hardware in this project. No wires, soldering, no analog sensor
 bugs, etc. You need to work with simulated sensor nodes and control-panel nodes.
 
-###4 THE TASK OF THE PROJECT
+# 4 THE TASK OF THE PROJECT
 
 Your task in this project is to implement a meaningful application and its components for a
 complete smart farming solution. The solution includes communication with sockets. You need to
@@ -59,7 +59,7 @@ IDATT2003: Programming-2 by making a simple GUI. GUI may display sensor nodes an
 
 See more detailed requirements below.
 
-### 5 REQUIREMENT OVERVIEW
+# 5 REQUIREMENT OVERVIEW
 
 Your solution consists of several parts, all of which must be delivered by your group:
 
@@ -73,7 +73,7 @@ Your solution consists of several parts, all of which must be delivered by your 
     5. Document the work process throughout the semester.
     6. Create a presentation video.
 
-##5.1 PROTOCOL REQUIREMENTS
+## 5.1 PROTOCOL REQUIREMENTS
 
 The following fundamental requirements must be followed by the application-layer communication
 protocol you design:
@@ -104,7 +104,7 @@ protocol you design:
 Both the protocol and the implementation must ensure that the expected features of both the sensornodes 
 and control-panel nodes are provided. See the expectations of the nodes below.
 
-#5.1.1 Sensor node requirements
+### 5.1.1 Sensor node requirements
 
 Each sensor-node can do the following:
 
@@ -124,7 +124,7 @@ by their type. If you want to support multiple instances of the same sensor type
 to introduce the addressing of the sensors (and actuators). For example, temperature sensors 1 and
 2 on the sensor node 7, humidity sensors 1, 2 and 3 on sensor node 12, etc.
 
-#5.1.2 Control-panel node requirements
+### 5.1.2 Control-panel node requirements
 
 Each control-panel node can do the following:
 
@@ -138,7 +138,7 @@ Each control-panel node can do the following:
     6. Send control commands to any sensor node. For example, turn off the fan on sensor-node
        number 5.
 
-##5.2 PROTOCOL DESCRIPTION REQUIREMENTS
+## 5.2 PROTOCOL DESCRIPTION REQUIREMENTS
 
 You need to describe your protocol in a markdown (https://www.markdownguide.org/cheatsheet/) 
 document named protocol.md inside your repository. There you need to describe the following 
@@ -172,7 +172,7 @@ aspects of your protocol:
 For each of the design choices provide a short justification: why did you choose to design it the way
 you did?
 
-##5.3 PROGRAMMING REQUIREMENTS
+## 5.3 PROGRAMMING REQUIREMENTS
 
 Your group needs to program all the necessary parts for the whole application:
 
@@ -191,7 +191,7 @@ You need to program the necessary business logic and communication interface, in
     • Forwarding the commands to the desired actuator(s) on the sensor node.
     • Handling connection errors and messaging errors properly.
 
-##5.4 CODE QUALITY REQUIREMENTS
+## 5.4 CODE QUALITY REQUIREMENTS
 
 Throughout the whole study program, you are learning good code development principles. You
 started those in Programming 1 and 2 and continue in this and other courses. Therefore, we expect
@@ -226,7 +226,7 @@ of the project may be decreased if your code looks messy and unprofessional.
        folder with the "final code", they may evaluate something that was an intermediary version,
        and you may get a reduced grade for it.
 
-##5.5 WORK PROCESS DOCUMENTATION REQUIREMENTS
+## 5.5 WORK PROCESS DOCUMENTATION REQUIREMENTS
 
 We don’t define any strict rules on which tools you must use (except for Git), but we expect that
 you provide some form of documentation of the following:
@@ -249,7 +249,7 @@ you provide some form of documentation of the following:
        It is suggested that you keep the sprint documentation in Git as well, but you are allowed to use
        Wiki pages, Jira or other tools if you want.
 
-##5.6 VIDEO-PRESENTATION REQUIREMENTS
+## 5.6 VIDEO-PRESENTATION REQUIREMENTS
 
 The group must record a 10-15 minute video-presentation of the project (English), where the following
 elements are included:
@@ -274,7 +274,7 @@ suggested that you plan your presentation beforehand, try how you would explain 
 much time that would take, etc. In other terms - prepare for the video presentation in the same way
 as you would prepare for a physical presentation in the class.
 
-###6 POSSIBLE EXTRAS
+# 6 POSSIBLE EXTRAS
 
 If you cover all the fundamental requirements, the project is considered "good" and deserves a C-level
 grade. If you want to get an A-level or B-level grade, you need to implement something extra. Only
@@ -302,7 +302,7 @@ extras! Here are some suggestions for potential extras:
     6. Support data of different resolutions. For example, the sensor nodes could buffer and aggregate
        data, and the actuator nodes could request the 1- 1-minute averages, 1-hour averages, etc.
 
-###7 DELIVERABLES IN INSPERA
+# 7 DELIVERABLES IN INSPERA
 
 The project is handed in as a group-portfolio in the Inspera exam system. Each group delivers a
 single hand in. The portfolio consists of the following elements:
@@ -321,7 +321,7 @@ single hand in. The portfolio consists of the following elements:
      4. Link to sprint reports. These can be either .md files, .pdf files or other files, stored online.
      5. Video presentation - a video file (.mp4 or other popular video formats).
 
-###8 GRADING
+# 8 GRADING
 
 The projects will be graded as a whole, by humans. This means that there is no specific formula
 which an artificial intelligence could use to grade all projects. Here is a proposed grading schema,
@@ -332,7 +332,7 @@ in a case of the complaint). The grading will happen in three phases:
 2. Identify the excellence in the project.
 3. Decide whether the group gets the same grade or individual grades are needed
 
-##8.1 FUNDAMENTAL REQUIREMENT CHECK
+## 8.1 FUNDAMENTAL REQUIREMENT CHECK
 ![image](https://github.com/user-attachments/assets/5eddc095-93f2-4427-9cb6-9c19fe883988)
 
 If all the fundamental requirements are evaluated as "Good", the project deserves a "C-grade". If
@@ -340,17 +340,17 @@ some requirements are not met, the grade is reduced, based on the severity of th
 The examiners may decide to write down a "temporary fundamental grade". The evaluation continues
 with the excellence check.
 
-##8.2 EXCELLENCE CHECK
+## 8.2 EXCELLENCE CHECK
 
 When the fundamental evaluation is done, the "temporary fundamental grade" can be adjusted
 (upwards) based on the excellence demonstrated by the project.
 
-##8.3 FINAL PROJECT GRADE
+## 8.3 FINAL PROJECT GRADE
 
 After doing both the fundamental requirement check and excellence check, the examiners decide the
 final grade for the project.
 
-##8.4 INDIVIDUAL GRADES
+## 8.4 INDIVIDUAL GRADES
 
 By default, all the group members will get the same grade. However, individual (different) grades
 can be given to members of the same group if any of the following conditions are met:
@@ -362,7 +362,7 @@ can be given to members of the same group if any of the following conditions are
       to no documented contribution to the project. This can be concluded either from the video
       presentation, or report, or the Git-log. For example, one student does not have any Git commits.
 
-###9 DEADLINE
+# 9 DEADLINE
 
 Submission on Inspera:
 Submission open: 26 November 2024
