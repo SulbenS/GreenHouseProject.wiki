@@ -1,8 +1,9 @@
 # 1 VERSION HISTORY
 
-v2.0 Revised version, 26-09-2024******
-Carefully read this document. Please talk to the teacher about any unclear or ambiguity you find******
-so that this document can be revised beforehand.******
+v2.0 Revised version, 26-09-2024
+
+Carefully read this document. Please talk to the teacher about any unclear or ambiguity you find
+so that this document can be revised beforehand.
 
 # 2 INTRODUCTION
 
@@ -365,5 +366,6 @@ can be given to members of the same group if any of the following conditions are
 # 9 DEADLINE
 
 Submission on Inspera:
+
 Submission open: 26 November 2024
 Submission close: 02 December 2024
