@@ -1,8 +1,8 @@
 # 1 VERSION HISTORY
 
-v2.0 Revised version, 26-09-2024
-Carefully read this document. Please talk to the teacher about any unclear or ambiguity you find
-so that this document can be revised beforehand.
+v2.0 Revised version, 26-09-2024******
+Carefully read this document. Please talk to the teacher about any unclear or ambiguity you find******
+so that this document can be revised beforehand.******
 
 # 2 INTRODUCTION
 
