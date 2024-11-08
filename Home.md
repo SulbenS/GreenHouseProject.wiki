@@ -1,6 +1,6 @@
 # Table of contents
 
-[Team members and roles](https://github.com/SulbenS/GreenHouseProject/wiki/Team-members)\
+[Team members and roles](https://github.com/SulbenS/GreenHouseProject/wiki/Team-members-and-roles)\
 [Project document](https://github.com/SulbenS/GreenHouseProject/wiki/Project-Document)\
 [Sprints](https://github.com/SulbenS/GreenHouseProject/wiki/Sprints)\
 [Sprint retrospective](https://github.com/SulbenS/GreenHouseProject/wiki/Sprint-retrospective)\
