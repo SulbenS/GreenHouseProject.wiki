@@ -1,5 +1,5 @@
 # Table of contents
 
 [Project document](https://github.com/SulbenS/GreenHouseProject/wiki/Project-Document)\
-[Team-members and roles](https://github.com/SulbenS/GreenHouseProject/wiki/Team members)\
+[Team-members and roles](https://github.com/SulbenS/GreenHouseProject/wiki/Team-members)\
 [Daily log](https://github.com/SulbenS/GreenHouseProject/wiki/Daily-log)
