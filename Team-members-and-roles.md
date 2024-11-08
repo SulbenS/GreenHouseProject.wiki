@@ -1,4 +1,4 @@
-|Name|Role|
+|Name|Primary role|secondary role|
 |--------|--------|
 |Petter Ytterdahl|developer|
 |Mathias Ytterdal Løvnes|developer|
