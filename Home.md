@@ -1,1 +1,5 @@
-Welcome to the GreenHouseProject wiki!
+# Welcome to the GreenHouseProject wiki!
+
+# Table of contents
+
+Project document
