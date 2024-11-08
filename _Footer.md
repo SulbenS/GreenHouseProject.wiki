@@ -1,4 +1,4 @@
-# **Project Document**
+**Project Document**
 
 # 1 VERSION HISTORY
 
