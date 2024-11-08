@@ -1,7 +1,7 @@
 ## 11.11.24
 Overview: 
 
-Team members: 
+Team members:\ 
 Marcus: 
 
 Mathias: 
@@ -15,7 +15,7 @@ Sivert:
 ## 12.11.24
 Overview: 
 
-Team members: 
+Team members:\
 Marcus: 
 
 Mathias: 
