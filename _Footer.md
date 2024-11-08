@@ -80,7 +80,7 @@ See more detailed requirements below.
 Your solution consists of several parts, all of which must be delivered by 
 your group:
 
-    1. Design an application-layer communication protocol for data exchange 
+> 1. Design an application-layer communication protocol for data exchange 
        between the sensor/actuator nodes, and control panel nodes.
     2. Describe your protocol. You need to write a documentation of your 
        protocol (Report), where you describe the protocol as clearly and 
