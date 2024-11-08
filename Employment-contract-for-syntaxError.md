@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/1504c55a-1799-4962-85d1-1ed04fc774cb =x250)
+![image](https://github.com/user-attachments/assets/1504c55a-1799-4962-85d1-1ed04fc774cb =250x250)
 
 Members: \ 
 Marcus André Skaue -  
