@@ -42,7 +42,7 @@ Any members that do not meet, nor notify the other members of their lack of atte
 
 Signatur: 
 
-Sivert Sulebakk 	________________Sivert Sulebakk___________________ 
+Sivert Sulebakk 	________________ Sivert Sulebakk___________________ 
 
 Marcus André Skaue 	________________ Marcus Skaue___________________ 
 
