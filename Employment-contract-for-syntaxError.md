@@ -1,6 +1,3 @@
-
-![image](https://github.com/user-attachments/assets/1504c55a-1799-4962-85d1-1ed04fc774cb)
-
 Members: \ 
 Marcus André Skaue -  
 Sivert Sulebakk - Document responsible 
