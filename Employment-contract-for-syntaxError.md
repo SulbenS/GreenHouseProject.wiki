@@ -48,6 +48,6 @@ Marcus André Skaue 	________________ Marcus Skaue___________________
 
 Petter J. Ytterdahl	________________ Petter Ytterdahl__________________ 
 
-Marius Rusten 		_________________Marius Rusten__________________ 
+Marius Rusten 		__________________Marius Rusten___________________ 
 
 Mathias Løvnes 	_________________ Mathias Løvnes__________________ 
