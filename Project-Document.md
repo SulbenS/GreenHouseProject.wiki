@@ -115,6 +115,7 @@ communicationprotocol you design:
 
        Examples: turn off all actuators (heaters, fans, window openers) at sensor node 7; 
        or turn on all fans at sensor nodes 7, 12, and 19.
+
     7. Decide the form of information flow. Will the control-panel nodes request (pull) the 
        information every time? Or will the sensor nodes actively report the information 
        without requesting (push)? Is this a publish-subscribe type of information system?
