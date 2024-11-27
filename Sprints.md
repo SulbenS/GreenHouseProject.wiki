@@ -34,8 +34,8 @@ This sprint is about understanding the template code, and making the member read
 ## Goal
 Ensure that all team members thoroughly understand the codebase we are working with, including its structure, functionality, and dependencies, to enable efficient collaboration, debugging, and future development.
 
-## Deadline
-- 20.11.24
+## Start - Deadline
+- 18.11.24 - 20.11.24
 
 # Sprint 3:
 This sprint focuses on milstone ...... and is about ......\
