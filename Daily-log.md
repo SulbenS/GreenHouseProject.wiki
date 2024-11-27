@@ -49,6 +49,26 @@ Sivert:
 - Organized the GitHub Wiki
 - transfers alle the other documents and issues to GitHub
 
+## 12.11.24
+### Overview: 
+- Organized the git hub
+
+### Team members:
+Marcus: 
+- worekd on other group project
+
+Mathias: 
+- worekd on other group project
+
+Marius: 
+- worekd on other group project
+
+Petter: 
+- worekd on other group project
+
+Sivert: 
+- Organized the git hub
+
 ## 19.11.24
 ### Overview:
 - Increased understanding towards the project.
