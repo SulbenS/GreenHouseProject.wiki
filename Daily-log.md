@@ -71,7 +71,7 @@
 - Organized the GitHub
 
 # Sprint 2
-## 191.11.24
+## 19.11.24
 **Overview:**
 - Increased understanding towards the project.
 
