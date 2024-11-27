@@ -1,8 +1,8 @@
 ## 11.11.24
-Overview: 
+### Overview: 
 - Created the project document and organized the work/GitHub
 
-Team members:\
+### Team members:\
 Marcus: 
 - Employment contract
 
@@ -25,10 +25,10 @@ Sivert:
 - Organized the GitHub Wiki
 
 ## 12.11.24
-Overview: 
+### Overview: 
 - Created the project document and organized the work/GitHub
 
-Team members:\
+### Team members:\
 Marcus: 
 
 Mathias: 
@@ -40,10 +40,10 @@ Petter:
 Sivert: 
 
 ## 19.11.24
-Overview:
+### Overview:
 - Increased understanding towards the project.
 
-Team members:\
+### Team members:\
 Marcus: 
 - Increased understanding towards the project.
 
@@ -60,10 +60,10 @@ Sivert:
 - Increased understanding towards the project.
 
 ## 20.11.24
-Overview: 
+### Overview: 
 - Increased understanding towards the project
 
-Team members:\
+### Team members:\
 Marcus: 
 - Increased understanding towards the project.
 
@@ -80,9 +80,9 @@ Sivert:
 - Increased understanding towards the project. 
 
 ## 12.11.24
-Overview: 
+### Overview: 
 
-Team members:\
+### Team members:\
 Marcus: 
 
 Mathias: 
