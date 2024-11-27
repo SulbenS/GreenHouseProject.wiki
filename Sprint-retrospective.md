@@ -3,38 +3,38 @@ The team has been diligently preparing for the project by creating key documents
 
 ## Documents Prepared
 
-Team Members and Roles:
+Team Members and Roles:\
 This document identifies all team members and their respective roles, ensuring clarity of responsibilities and efficient communication. Each member's primary and secondary tasks are defined to maintain flexibility and adaptability.
 
-Project Document
+Project Document:\
 This comprehensive document outlines the project's objectives, tasks, and requirements. It includes:
 
 - Scenario
 - Task of the project.
 - Requirements.
 
-Sprints: 
+Sprints: \
 A detailed breakdown of the sprint structure, focusing on iterative development. This document includes:
 
 - Sprint Goals: Clearly defined focus areas for each sprint.
 - Duration: The timeline for every sprint, including milestones.
 - Tasks: A list of tasks planned for completion during each sprint.
 
-Sprint Retrospective:
+Sprint Retrospective:\
 This document captures the retrospective insights from each sprint, helping the team reflect on:
 
 - What went well: Highlights successes and best practices.
 - What could improve: Identifies challenges and opportunities for growth.
 - Action points: Provides recommendations for the next sprint.
 
-Daily Log:
+Daily Log:\
 A logbook where team members record their daily contributions. This ensures transparency and keeps everyone informed of:
 
 - Tasks completed: Summaries of individual accomplishments.
 - Challenges faced: Notes on any obstacles encountered.
 - Next steps: Plans for the upcoming day.
 
-Timesheet
+Timesheet:\
 A timesheet is a document used to track the amount of time team members spend on various tasks and activities. It provides:
 
 - Daily Entries: Logs of hours worked each day.
