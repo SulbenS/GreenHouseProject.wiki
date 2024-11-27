@@ -1,7 +1,7 @@
 # Sprint 1:
 The team has been diligently preparing for the project by creating key documents, setting up an issue board for task tracking, and organizing a GitHub repository to facilitate version control and collaboration. Below is an overview of the steps taken and the prepared materials:
 
-## Goals.
+## Goals
 - The sprint is considered done when the following goals are achieved
 
 Team Members and Roles:
@@ -25,8 +25,17 @@ Issue Board:
 Setup GitHub:
 - set up GitHub repository to serve as the central hub for the project's files and codebase.
 
+## Deadline
+- 15.11.24
+
 # Sprint 2:
-preperd the team for the task, every team
+this sprint is about understanding the tamplate code, and making the member ready for the project
+
+## Goal
+Ensure that all team members thoroughly understand the codebase we are working with, including its structure, functionality, and dependencies, to enable efficient collaboration, debugging, and future development.
+
+## Deadline
+- 20.11.24
 
 # Sprint 3:
 This sprint foucuses on milstone ...... and is about ......\
