@@ -38,16 +38,16 @@ Ensure that all team members thoroughly understand the codebase we are working w
 - 18.11.24 - 20.11.24
 
 # Sprint 3:
-This sprint focuses on milstone ...... and is about ......\
-The following issues was identified and splitted into smaller issues
+Develop the TCP protocol, create protocol documentation, and integrate the protocol with the preexisting codebase.
+
+## Start - Deadline
+- 25.11.24 - 30.11.24
 
 # Sprint 4:
-This sprint focuses on milstone ...... and is about ......\
-The following issues was identified and splitted into smaller issues
+This sprint focuses on debuging, documentation and creating the film for the project
 
-# Sprint 5:
-This sprint focuses on milstone ...... and is about ......\
-The following issues was identified and splitted into smaller issues
+## Start - Deadline
+- 29.11.24 - 02.12.24
 
 # General organisation for the sprints
 We worked on each sprint for about one week before moving on to the next ....
