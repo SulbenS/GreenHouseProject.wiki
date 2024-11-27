@@ -1,7 +1,9 @@
 # Sprint 1:
-The team has been diligently preparing for the project by creating key documents, setting up an issue board for task tracking, and organizing a GitHub repository to facilitate version control and collaboration. Below is an overview of the steps taken and the prepared materials:
+During this sprint the team has been preparing for the project by creating key documents, setting up an issue board for task tracking, and organizing a GitHub repository to facilitate version control and collaboration.
 
-## Documents Prepared
+##Overview of the task that has been completed
+
+### Documents Prepared
 
 Team Members and Roles:\
 This document identifies all team members and their respective roles, ensuring clarity of responsibilities and efficient communication. Each member's primary and secondary tasks are defined to maintain flexibility and adaptability.
@@ -42,7 +44,7 @@ A timesheet is a document used to track the amount of time team members spend on
 - Accountability: Ensures accurate tracking of contributions for transparency.
 The timesheet supports project management by offering insights into time allocation and productivity.
 
-## Issue Board
+### Issue Board
 The team has set up an issue board to streamline task management. This includes:
 
 - Backlog: Tasks awaiting assignment.
@@ -51,7 +53,7 @@ The team has set up an issue board to streamline task management. This includes:
 - Done: Successfully completed tasks.
 - The issue board ensures that all team members are aligned and can track the project's progress in real-time.
 
-## GitHub Setup
+### GitHub Setup
 A GitHub repository has been created to serve as the central hub for the project's files and codebase. Key setup actions include:
 
 - Repository Initialization: A clean repository with an appropriate structure.
@@ -59,6 +61,17 @@ A GitHub repository has been created to serve as the central hub for the project
 - README File: A detailed README file with an overview of the project and setup instructions for developers.
 - Issue Tracking Integration: Linking GitHub Issues with the issue board for seamless task tracking.
 - Access Control: Configuring permissions to ensure secure and efficient collaboration.
+
+## Retrospective
+
+### good:
+- documentation
+- time spent: \
+short sprint, of 2 days, where alot was don.
+
+### bad:
+- issue board: \
+A lot of the requirements were already completed in the template code. The group should have reviewed the code more thoroughly before creating the issue board.
 
 # Sprint 2:
 
