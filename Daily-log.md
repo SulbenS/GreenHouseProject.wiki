@@ -1,9 +1,9 @@
 # Sprint 1
 ## 08.11.24
-#### Overview: 
+**Overview:**
 - Created the project document and organized the work/GitHub
 
-### Team members:
+**Team members:**
 Marcus: 
 - Employment contract
 
@@ -24,10 +24,10 @@ Sivert:
 - Employment contract
 
 ## 11.11.24
-### Overview: 
+**Overview:**
 - Created the project document and organized the work/GitHub
 
-### Team members:
+**Team members:**
 Marcus: 
 - Employment contract
 
@@ -51,10 +51,10 @@ Sivert:
 - transfers alle the other documents and issues to GitHub
 
 ## 12.11.24
-### Overview: 
+**Overview:**
 - Organized the git hub
 
-### Team members:
+**Team members:**
 Marcus: 
 - worekd on other group project
 
@@ -72,10 +72,10 @@ Sivert:
 
 # Sprint 2
 ## 19.11.24
-### Overview:
+**Overview:**
 - Increased understanding towards the project.
 
-### Team members:
+**Team members:**
 Marcus: 
 - Increased understanding towards the project.
 
@@ -93,10 +93,10 @@ Sivert:
 
 # Sprint 3
 ## 20.11.24
-### Overview: 
+**Overview:** 
 - Increased understanding towards the project
 
-### Team members:
+**Team members:**
 Marcus: 
 - Increased understanding towards the project.
 
@@ -113,9 +113,9 @@ Sivert:
 - Increased understanding towards the project. 
 
 ## 26.11.24
-### Overview: 
+**Overview:** 
 
-### Team members:
+**Team members:**
 Marcus: 
 
 Mathias: 
@@ -127,9 +127,9 @@ Petter:
 Sivert: 
 
 ## 27.11.24
-### Overview: 
+**Overview:**
 
-### Team members:
+**Team members:**
 Marcus: 
 
 Mathias: 
@@ -141,9 +141,8 @@ Petter:
 Sivert: 
 
 ## 12.11.24
-### Overview: 
-
-### Team members:
+**Overview:**
+**Team members:**
 Marcus: 
 
 Mathias: 
