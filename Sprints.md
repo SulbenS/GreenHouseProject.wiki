@@ -3,19 +3,19 @@ The team has been diligently preparing for the project by creating key documents
 
 ## The sprint is considered done when the following goals are achieved.
 
-### Team Members and Roles:
+Team Members and Roles:
 - create a document identifies all team members and their respective roles
-### Project Document:
+Project Document:
 - include the project document in to the GitHub
-### Sprints:
+Sprints:
 - create a document that that breaksdown of the sprint structure.
-### Sprint Retrospective:
+Sprint Retrospective:
 - create a document that captures the retrospective insights from each sprint.
-### Daily Log:
+Daily Log:
 - create a logbook where team and members of the team record their daily contributions.
-### Issue Board:
+Issue Board:
 - set up an issue board to streamline task management.
-### Setup GitHub:
+Setup GitHub:
 - set up GitHub repository to serve as the central hub for the project's files and codebase.
 
 # Sprint 2:
