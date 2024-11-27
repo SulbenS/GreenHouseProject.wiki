@@ -9,17 +9,19 @@ Mathias:
 - Employment contract
 
 Marius: 
-- sprint
-- sprint retrospective
-- team members and roles
+- Sprint
+- Sprint retrospective
+- Team members and roles
 
 Petter: 
-- timeTable
-- dayly log
-- team members and roles
+- TimeTable
+- Dayly log
+- Team members and roles
 
 Sivert: 
-- setting up the GitHub repository
+- Setting up the GitHub repository
+- Imported the porject document to the GitHub
+- Organized the GitHub Wiki
 
 ## 12.11.24
 Overview: 
