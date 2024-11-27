@@ -1,7 +1,7 @@
 # Sprint 1:
 During this sprint the team has been preparing for the project by creating key documents, setting up an issue board for task tracking, and organizing a GitHub repository to facilitate version control and collaboration.
 
-##Overview of the task that has been completed
+## Overview of the task that has been completed
 
 ### Documents Prepared
 
