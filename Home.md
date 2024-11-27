@@ -5,5 +5,5 @@
 [Sprints](https://github.com/SulbenS/GreenHouseProject/wiki/Sprints)\
 [Sprint retrospective](https://github.com/SulbenS/GreenHouseProject/wiki/Sprint-retrospective)\
 [Daily log](https://github.com/SulbenS/GreenHouseProject/wiki/Daily-log)
-[Employment contract](https://github.com/SulbenS/GreenHouseProject/wiki/Employment-contract-for-syntaxError)
+[Employment contract](https://github.com/SulbenS/GreenHouseProject/wiki/Employment-contract-for-syntaxError)\
 [Timetable](https://github.com/SulbenS/GreenHouseProject/wiki/Time-Table)
