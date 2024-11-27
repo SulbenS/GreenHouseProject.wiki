@@ -45,8 +45,7 @@ A timesheet is a document used to track the amount of time team members spend on
 The timesheet supports project management by offering insights into time allocation and productivity.
 
 ### Issue Board
-The team has set up an issue board to streamline task management. This includes:
-
+The team has set up an issue board to streamline task management. \
 The issue board ensures that all team members are aligned and can track the project's progress in real-time.
 
 ### GitHub Setup
