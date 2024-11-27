@@ -1,9 +1,9 @@
 # Sprint 1:
 The team has been diligently preparing for the project by creating key documents, setting up an issue board for task tracking, and organizing a GitHub repository to facilitate version control and collaboration. Below is an overview of the steps taken and the prepared materials:
 
-##3 Team Members and Roles:
+### Team Members and Roles:
 - create a document identifies all team members and their respective roles
-##3 Project Document:
+### Project Document:
 - include the project document in to the GitHub
 ### Sprints:
 - create a document that that breaksdown of the sprint structure.
