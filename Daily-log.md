@@ -3,7 +3,7 @@
 **Overview:**
 - Created the project document and organized the work/GitHub
 
-**Team members:**
+**Team members:**\
 *Marcus:*
 - Employment contract
 
@@ -27,7 +27,7 @@
 **Overview:**
 - Created the project document and organized the work/GitHub
 
-**Team members:**
+**Team members:**\
 *Marcus:* 
 - Employment contract
 
@@ -54,7 +54,7 @@
 **Overview:**
 - Organized the git hub
 
-**Team members:**
+**Team members:**\
 *Marcus:*
 - worekd on other group project
 
@@ -75,7 +75,7 @@
 **Overview:**
 - Increased understanding towards the project.
 
-**Team members:**
+**Team members:**\
 *Marcus:* 
 - Increased understanding towards the project.
 
@@ -96,7 +96,7 @@
 **Overview:** 
 - Increased understanding towards the project
 
-**Team members:**
+**Team members:**\
 *Marcus:* 
 - Increased understanding towards the project.
 
@@ -115,7 +115,7 @@
 ## 26.11.24
 **Overview:** 
 
-**Team members:**
+**Team members:**\
 *Marcus:*
 
 *Mathias:* 
@@ -129,7 +129,7 @@
 ## 27.11.24
 **Overview:**
 
-**Team members:**
+**Team members:**\
 *Marcus:*
 
 *Mathias:* 
@@ -142,7 +142,7 @@
 
 ## 12.11.24
 **Overview:**
-**Team members:**
+**Team members:**\
 *Marcus:*
 
 *Mathias:* 
