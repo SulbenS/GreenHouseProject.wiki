@@ -112,20 +112,6 @@ Petter:
 Sivert: 
 - Increased understanding towards the project. 
 
-## 12.11.24
-### Overview: 
-
-### Team members:
-Marcus: 
-
-Mathias: 
-
-Marius: 
-
-Petter: 
-
-Sivert: 
-
 ## 26.11.24
 ### Overview: 
 
@@ -141,6 +127,20 @@ Petter:
 Sivert: 
 
 ## 27.11.24
+### Overview: 
+
+### Team members:
+Marcus: 
+
+Mathias: 
+
+Marius: 
+
+Petter: 
+
+Sivert: 
+
+## 12.11.24
 ### Overview: 
 
 ### Team members:
