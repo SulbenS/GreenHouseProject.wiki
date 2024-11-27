@@ -1,7 +1,8 @@
 # Sprint 1:
 The team has been diligently preparing for the project by creating key documents, setting up an issue board for task tracking, and organizing a GitHub repository to facilitate version control and collaboration. Below is an overview of the steps taken and the prepared materials:
 
-## The sprint is considered done when the following goals are achieved.
+## Goals.
+- The sprint is considered done when the following goals are achieved
 
 Team Members and Roles:
 - create a document identifies all team members and their respective roles
