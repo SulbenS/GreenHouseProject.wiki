@@ -6,7 +6,7 @@ During this sprint the team has been preparing for the project by creating key d
 ### Documents Prepared
 
 Team Members and Roles:\
-This document identifies all team members and their respective roles, ensuring clarity of responsibilities and efficient communication. Each member's primary and secondary tasks are defined to maintain flexibility and adaptability.
+This document identifies all team members and their respective roles, ensuring clarity of responsibilities. Each member's primary and secondary tasks are defined to maintain flexibility and adaptability.
 
 Project Document:\
 This comprehensive document outlines the project's objectives, tasks, and requirements. It includes:
