@@ -1,3 +1,27 @@
+## 08.11.24
+### Overview: 
+- Created the project document and organized the work/GitHub
+
+### Team members:
+Marcus: 
+- Employment contract
+
+Mathias: 
+- Employment contract
+
+Marius: 
+- Sprint
+- Sprint retrospective
+- Team members and roles
+
+Petter: 
+- TimeTable
+- Dayly log
+- Team members and roles
+
+Sivert: 
+- Employment contract
+
 ## 11.11.24
 ### Overview: 
 - Created the project document and organized the work/GitHub
@@ -23,21 +47,7 @@ Sivert:
 - Setting up the GitHub repository
 - Imported the porject document to the GitHub
 - Organized the GitHub Wiki
-
-## 12.11.24
-### Overview: 
-- Created the project document and organized the work/GitHub
-
-### Team members:
-Marcus: 
-
-Mathias: 
-
-Marius: 
-
-Petter: 
-
-Sivert: 
+- transfers alle the other documents and issues to GitHub
 
 ## 19.11.24
 ### Overview:
