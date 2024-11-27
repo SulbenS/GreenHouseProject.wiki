@@ -34,7 +34,15 @@ A logbook where team members record their daily contributions. This ensures tran
 - Challenges faced: Notes on any obstacles encountered.
 - Next steps: Plans for the upcoming day.
 
-Issue Board
+Timesheet
+A timesheet is a document used to track the amount of time team members spend on various tasks and activities. It provides:
+
+- Daily Entries: Logs of hours worked each day.
+- Task Association: Links hours to specific tasks or activities.
+- Accountability: Ensures accurate tracking of contributions for transparency.
+The timesheet supports project management by offering insights into time allocation and productivity.
+
+## Issue Board
 The team has set up an issue board to streamline task management. This includes:
 
 - Backlog: Tasks awaiting assignment.
@@ -43,7 +51,7 @@ The team has set up an issue board to streamline task management. This includes:
 - Done: Successfully completed tasks.
 - The issue board ensures that all team members are aligned and can track the project's progress in real-time.
 
-GitHub Setup
+## GitHub Setup
 A GitHub repository has been created to serve as the central hub for the project's files and codebase. Key setup actions include:
 
 - Repository Initialization: A clean repository with an appropriate structure.
