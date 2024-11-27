@@ -1,3 +1,4 @@
+# Sprint 1
 ## 08.11.24
 ### Overview: 
 - Created the project document and organized the work/GitHub
@@ -69,6 +70,7 @@ Petter:
 Sivert: 
 - Organized the git hub
 
+# Sprint 2
 ## 19.11.24
 ### Overview:
 - Increased understanding towards the project.
@@ -89,6 +91,7 @@ Petter:
 Sivert: 
 - Increased understanding towards the project.
 
+# Sprint 3
 ## 20.11.24
 ### Overview: 
 - Increased understanding towards the project
@@ -110,6 +113,34 @@ Sivert:
 - Increased understanding towards the project. 
 
 ## 12.11.24
+### Overview: 
+
+### Team members:
+Marcus: 
+
+Mathias: 
+
+Marius: 
+
+Petter: 
+
+Sivert: 
+
+## 26.11.24
+### Overview: 
+
+### Team members:
+Marcus: 
+
+Mathias: 
+
+Marius: 
+
+Petter: 
+
+Sivert: 
+
+## 27.11.24
 ### Overview: 
 
 ### Team members:
