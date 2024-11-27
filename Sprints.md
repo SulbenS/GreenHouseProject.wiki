@@ -1,7 +1,7 @@
 # Sprint 1:
 The team has been diligently preparing for the project by creating key documents, setting up an issue board for task tracking, and organizing a GitHub repository to facilitate version control and collaboration. Below is an overview of the steps taken and the prepared materials:
 
-## Goals
+### Goals
 - The sprint is considered done when the following goals are achieved
 
 Team Members and Roles:
@@ -25,28 +25,28 @@ Issue Board:
 Setup GitHub:
 - set up GitHub repository to serve as the central hub for the project's files and codebase.
 
-## Start - Deadline
+### Start - Deadline
 -  11.11.24 - 15.11.24
 
 # Sprint 2:
 This sprint is about understanding the template code, and making the member ready for the project
 
-## Goal
+### Goal
 Ensure that all team members thoroughly understand the codebase we are working with, including its structure, functionality, and dependencies, to enable efficient collaboration, debugging, and future development.
 
-## Start - Deadline
+### Start - Deadline
 - 18.11.24 - 20.11.24
 
 # Sprint 3:
 Develop the TCP protocol, create protocol documentation, and integrate the protocol with the preexisting codebase.
 
-## Start - Deadline
+### Start - Deadline
 - 25.11.24 - 30.11.24
 
 # Sprint 4:
 This sprint focuses on debuging, documentation and creating the film for the project
 
-## Start - Deadline
+### Start - Deadline
 - 29.11.24 - 02.12.24
 
 # General organisation for the sprints
