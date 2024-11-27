@@ -40,11 +40,15 @@ Ensure that all team members thoroughly understand the codebase we are working w
 # Sprint 3:
 Develop the TCP protocol, create protocol documentation, and integrate the protocol with the preexisting codebase.
 
+## Goal
+
 ### Start - Deadline
 - 25.11.24 - 30.11.24
 
 # Sprint 4:
 This sprint focuses on debuging, documentation and creating the film for the project
+
+### Goal
 
 ### Start - Deadline
 - 29.11.24 - 02.12.24
