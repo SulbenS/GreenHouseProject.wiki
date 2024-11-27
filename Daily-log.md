@@ -17,7 +17,7 @@
 
 *Petter:*
 - TimeTable
-- Dayly log
+- Daily log
 - Team members and roles
 
 *Sivert:*
@@ -41,37 +41,37 @@
 
 *Petter:*
 - TimeTable
-- Dayly log
+- Daily log
 - Team members and roles
 
 *Sivert:* 
 - Setting up the GitHub repository
-- Imported the porject document to the GitHub
+- Imported the project document to the GitHub
 - Organized the GitHub Wiki
 - transfers alle the other documents and issues to GitHub
 
 ## 12.11.24
 **Overview:**
-- Organized the git hub
+- Organized the GitHub
 
 **Team members:**\
 *Marcus:*
-- worekd on other group project
+- worked on other group project
 
 *Mathias:*
-- worekd on other group project
+- worked on other group project
 
 *Marius:* 
-- worekd on other group project
+- worked on other group project
 
 *Petter:*
-- worekd on other group project
+- worked on other group project
 
 *Sivert:*
-- Organized the git hub
+- Organized the GitHub
 
 # Sprint 2
-## 18.11.24
+## 191.11.24
 **Overview:**
 - Increased understanding towards the project.
 
@@ -91,7 +91,7 @@
 *Sivert:*
 - Increased understanding towards the project.
 
-## 19.11.24
+## 20.11.24
 **Overview:**
 - Increased understanding towards the project.
 
@@ -112,7 +112,7 @@
 - Increased understanding towards the project.
 
 # Sprint 3
-## 20.11.24
+
 **Overview:** 
 - Increased understanding towards the project
 
