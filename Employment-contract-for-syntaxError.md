@@ -1,9 +1,9 @@
 ### Members:
-Marcus André Skaue 
-Sivert Sulebakk 
-Petter J. Ytterdahl  
-Marius Rusten 
-Mathias Ytterdal Løvnes
+Marcus André Skaue \
+Sivert Sulebakk \
+Petter J. Ytterdahl \  
+Marius Rusten \
+Mathias Ytterdal Løvnes \
 
 ### Structure:
 The group structure shall be flat, but there is a team leader.  
