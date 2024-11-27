@@ -6,7 +6,7 @@ Marcus:
 - Employment contract
 
 Mathias: 
--Employment contract
+- Employment contract
 
 Marius: 
 - sprint
