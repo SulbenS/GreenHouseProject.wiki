@@ -1,7 +1,7 @@
 ### Members:
 Marcus André Skaue \
 Sivert Sulebakk \
-Petter J. Ytterdahl \  
+Petter J. Ytterdahl  
 Marius Rusten \
 Mathias Ytterdal Løvnes \
 
