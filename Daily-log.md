@@ -1,5 +1,6 @@
 ## 11.11.24
 Overview: 
+- Created the project document and organized the work/GitHub
 
 Team members:\
 Marcus: 
@@ -25,6 +26,7 @@ Sivert:
 
 ## 12.11.24
 Overview: 
+- Created the project document and organized the work/GitHub
 
 Team members:\
 Marcus: 
@@ -38,7 +40,8 @@ Petter:
 Sivert: 
 
 ## 19.11.24
-Overview: 
+Overview:
+- Increased understanding towards the project.
 
 Team members:\
 Marcus: 
