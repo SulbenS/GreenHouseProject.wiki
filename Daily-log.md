@@ -2,7 +2,7 @@
 ### Overview: 
 - Created the project document and organized the work/GitHub
 
-### Team members:\
+### Team members:
 Marcus: 
 - Employment contract
 
@@ -28,7 +28,7 @@ Sivert:
 ### Overview: 
 - Created the project document and organized the work/GitHub
 
-### Team members:\
+### Team members:
 Marcus: 
 
 Mathias: 
@@ -43,7 +43,7 @@ Sivert:
 ### Overview:
 - Increased understanding towards the project.
 
-### Team members:\
+### Team members:
 Marcus: 
 - Increased understanding towards the project.
 
@@ -63,7 +63,7 @@ Sivert:
 ### Overview: 
 - Increased understanding towards the project
 
-### Team members:\
+### Team members:
 Marcus: 
 - Increased understanding towards the project.
 
@@ -82,7 +82,7 @@ Sivert:
 ## 12.11.24
 ### Overview: 
 
-### Team members:\
+### Team members:
 Marcus: 
 
 Mathias: 
