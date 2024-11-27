@@ -1,5 +1,5 @@
 # Sprint 1
-## 08.11.24
+## 11.11.24
 **Overview:**
 - Created the project document and organized the work/GitHub
 
@@ -23,7 +23,7 @@
 *Sivert:*
 - Employment contract
 
-## 11.11.24
+## 12.11.24
 **Overview:**
 - Created the project document and organized the work/GitHub
 
@@ -50,7 +50,7 @@
 - Organized the GitHub Wiki
 - transfers alle the other documents and issues to GitHub
 
-## 12.11.24
+## 13.11.24
 **Overview:**
 - Organized the GitHub
 
