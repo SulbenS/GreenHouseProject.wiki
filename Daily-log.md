@@ -55,3 +55,37 @@ Petter:
 
 Sivert: 
 - Increased understanding towards the project.
+
+## 20.11.24
+Overview: 
+- Increased understanding towards the project
+
+Team members:\
+Marcus: 
+- Increased understanding towards the project.
+
+Mathias: 
+- Increased understanding towards the project.
+
+Marius: 
+- Increased understanding towards the project.
+
+Petter: 
+- Increased understanding towards the project.
+
+Sivert: 
+- Increased understanding towards the project. 
+
+## 12.11.24
+Overview: 
+
+Team members:\
+Marcus: 
+
+Mathias: 
+
+Marius: 
+
+Petter: 
+
+Sivert: 
