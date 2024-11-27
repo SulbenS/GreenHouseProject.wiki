@@ -15,7 +15,7 @@ Marius:
 
 Petter: 
 - timeTable
--- dayly log
+- dayly log
 - team members and roles
 
 Sivert: 
