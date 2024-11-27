@@ -38,16 +38,16 @@ Ensure that all team members thoroughly understand the codebase we are working w
 - 20.11.24
 
 # Sprint 3:
-This sprint foucuses on milstone ...... and is about ......\
-The folowing issues was identified and splited into smaller issues
+This sprint focuses on milstone ...... and is about ......\
+The following issues was identified and splitted into smaller issues
 
 # Sprint 4:
-This sprint foucuses on milstone ...... and is about ......\
-The folowing issues was identified and splited into smaller issues
+This sprint focuses on milstone ...... and is about ......\
+The following issues was identified and splitted into smaller issues
 
 # Sprint 5:
-This sprint foucuses on milstone ...... and is about ......\
-The folowing issues was identified and splited into smaller issues
+This sprint focuses on milstone ...... and is about ......\
+The following issues was identified and splitted into smaller issues
 
 # General organisation for the sprints
 We worked on each sprint for about one week before moving on to the next ....
