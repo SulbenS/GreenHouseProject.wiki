@@ -1,6 +1,6 @@
 # Sprint 1
 ## 08.11.24
-### Overview: 
+#### Overview: 
 - Created the project document and organized the work/GitHub
 
 ### Team members:
