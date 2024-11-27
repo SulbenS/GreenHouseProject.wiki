@@ -47,11 +47,7 @@ The timesheet supports project management by offering insights into time allocat
 ### Issue Board
 The team has set up an issue board to streamline task management. This includes:
 
-- Backlog: Tasks awaiting assignment.
-- In Progress: Tasks currently being worked on.
-- Review: Tasks completed but under review.
-- Done: Successfully completed tasks.
-- The issue board ensures that all team members are aligned and can track the project's progress in real-time.
+The issue board ensures that all team members are aligned and can track the project's progress in real-time.
 
 ### GitHub Setup
 A GitHub repository has been created to serve as the central hub for the project's files and codebase. Key setup actions include:
