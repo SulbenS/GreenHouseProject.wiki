@@ -29,7 +29,7 @@ Setup GitHub:
 - 15.11.24
 
 # Sprint 2:
-this sprint is about understanding the tamplate code, and making the member ready for the project
+This sprint is about understanding the template code, and making the member ready for the project
 
 ## Goal
 Ensure that all team members thoroughly understand the codebase we are working with, including its structure, functionality, and dependencies, to enable efficient collaboration, debugging, and future development.
