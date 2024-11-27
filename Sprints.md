@@ -25,8 +25,8 @@ Issue Board:
 Setup GitHub:
 - set up GitHub repository to serve as the central hub for the project's files and codebase.
 
-## Deadline
-- 15.11.24
+## Start - Deadline
+-  08.11.24 - 15.11.24
 
 # Sprint 2:
 This sprint is about understanding the template code, and making the member ready for the project
