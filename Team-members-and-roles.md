@@ -1,7 +1,7 @@
 |Name|Primary role|secondary role|
 |--------|--------|--------|
-|Petter Ytterdahl|TCP Responsible|developer|
-|Mathias Ytterdal Løvnes|Code Responsible|developer|
-|Marcus Skaue|Responsible|developer|
-|Marius Bringsvor Rusten|Front-end Responsible|developer|
-|Sivert Sulebakk|Document Responsible|developer|
+|Petter Ytterdahl|Back-end|developer|
+|Mathias Ytterdal Løvnes|Back-end|developer|
+|Marcus Skaue|Front-end|developer|
+|Marius Bringsvor Rusten|Front-end|developer|
+|Sivert Sulebakk|Document|developer|
