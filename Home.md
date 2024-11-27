@@ -1,4 +1,4 @@
-# Table of contents
+### Table of contents
 
 [1. Project Document](https://github.com/SulbenS/GreenHouseProject/wiki/1.-Project-Document)\
 [2. Employment contract](https://github.com/SulbenS/GreenHouseProject/wiki/2.-Employment-contract)\
