@@ -4,23 +4,23 @@
 - Created the project document and organized the work/GitHub
 
 **Team members:**
-Marcus: 
+*Marcus:*
 - Employment contract
 
-Mathias: 
+*Mathias:*
 - Employment contract
 
-Marius: 
+*Marius:* 
 - Sprint
 - Sprint retrospective
 - Team members and roles
 
-Petter: 
+*Petter:*
 - TimeTable
 - Dayly log
 - Team members and roles
 
-Sivert: 
+*Sivert:*
 - Employment contract
 
 ## 11.11.24
@@ -28,23 +28,23 @@ Sivert:
 - Created the project document and organized the work/GitHub
 
 **Team members:**
-Marcus: 
+*Marcus:* 
 - Employment contract
 
-Mathias: 
+*Mathias:*
 - Employment contract
 
-Marius: 
+*Marius:*
 - Sprint
 - Sprint retrospective
 - Team members and roles
 
-Petter: 
+*Petter:*
 - TimeTable
 - Dayly log
 - Team members and roles
 
-Sivert: 
+*Sivert:* 
 - Setting up the GitHub repository
 - Imported the porject document to the GitHub
 - Organized the GitHub Wiki
@@ -55,19 +55,19 @@ Sivert:
 - Organized the git hub
 
 **Team members:**
-Marcus: 
+*Marcus:*
 - worekd on other group project
 
-Mathias: 
+*Mathias:*
 - worekd on other group project
 
-Marius: 
+*Marius:* 
 - worekd on other group project
 
-Petter: 
+*Petter:*
 - worekd on other group project
 
-Sivert: 
+*Sivert:*
 - Organized the git hub
 
 # Sprint 2
@@ -76,19 +76,19 @@ Sivert:
 - Increased understanding towards the project.
 
 **Team members:**
-Marcus: 
+*Marcus:* 
 - Increased understanding towards the project.
 
-Mathias: 
+*Mathias:*
 - Increased understanding towards the project.
 
-Marius: 
+*Marius:* 
 - Increased understanding towards the project.
 
-Petter: 
+*Petter:* 
 - Increased understanding towards the project.
 
-Sivert: 
+*Sivert:*
 - Increased understanding towards the project.
 
 # Sprint 3
@@ -97,58 +97,58 @@ Sivert:
 - Increased understanding towards the project
 
 **Team members:**
-Marcus: 
+*Marcus:* 
 - Increased understanding towards the project.
 
-Mathias: 
+*Mathias:* 
 - Increased understanding towards the project.
 
-Marius: 
+*Marius:* 
 - Increased understanding towards the project.
 
-Petter: 
+*Petter:*
 - Increased understanding towards the project.
 
-Sivert: 
+*Sivert:* 
 - Increased understanding towards the project. 
 
 ## 26.11.24
 **Overview:** 
 
 **Team members:**
-Marcus: 
+*Marcus:*
 
-Mathias: 
+*Mathias:* 
 
-Marius: 
+*Marius:* 
 
-Petter: 
+*Petter:* 
 
-Sivert: 
+*Sivert:* 
 
 ## 27.11.24
 **Overview:**
 
 **Team members:**
-Marcus: 
+*Marcus:*
 
-Mathias: 
+*Mathias:* 
 
-Marius: 
+*Marius:* 
 
-Petter: 
+*Petter:* 
 
-Sivert: 
+*Sivert:*
 
 ## 12.11.24
 **Overview:**
 **Team members:**
-Marcus: 
+*Marcus:*
 
-Mathias: 
+*Mathias:* 
 
-Marius: 
+*Marius:* 
 
-Petter: 
+*Petter:* 
 
-Sivert: 
+*Sivert:*
