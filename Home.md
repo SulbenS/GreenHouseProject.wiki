@@ -5,5 +5,6 @@
 [3. Team members and roles](https://github.com/SulbenS/GreenHouseProject/wiki/3.-Team-members-and-roles)\
 [4. Sprints](https://github.com/SulbenS/GreenHouseProject/wiki/4.-Sprints)\
 [5. Sprint retrospective](https://github.com/SulbenS/GreenHouseProject/wiki/5.-Sprint-retrospective)\
-[6. Daily log](https://github.com/SulbenS/GreenHouseProject/wiki/6.-Daily-log)\
-[7. Timetable](https://github.com/SulbenS/GreenHouseProject/wiki/7.-Timetable)
+[6. Project retrospective](https://github.com/SulbenS/GreenHouseProject/wiki/6.-Project-retrospective)\
+[7. Daily log](https://github.com/SulbenS/GreenHouseProject/wiki/7.-Daily-log)\
+[8. Timetable](https://github.com/SulbenS/GreenHouseProject/wiki/8.-Timetable)
